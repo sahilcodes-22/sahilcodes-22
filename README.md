@@ -37,20 +37,6 @@
 
 ---
 
-
-<h3 align="center">Activity Graph</h3>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph-theta-seven.vercel.app/graph?username=sahilcodes-22&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true"
-    alt="GitHub Activity Graph"
-    width="100%"
-  />
-</p>
-
-
-
-
 <h3 align="center">Projects</h3>
 
 <p align="center">
